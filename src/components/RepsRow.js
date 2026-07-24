@@ -36,11 +36,15 @@ export default function RepsRow({ targetReps, loggedReps, onChange }) {
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: 'row', gap: 10 },
+  row: {
+    flexDirection: 'row',
+    marginTop: 20, marginBottom: 10,
+    justifyContent: "space-between"
+  },
   dot: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
+    width: 55,
+    height: 55,
+    borderRadius: 30,
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: colors.surfaceRaised,
